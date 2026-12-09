@@ -13,7 +13,7 @@ interface UrlCardProps {
 
 export function UrlCard({ url, onViewAnalytics, isLoadingAnalytics }: UrlCardProps) {
   const [copied, setCopied] = useState(false);
-
+  console.log("Rendering UrlCard for:", url); // Debug log
   const handleCopy = async () => {
     try {
       await navigator.clipboard.writeText(url.short_url);
